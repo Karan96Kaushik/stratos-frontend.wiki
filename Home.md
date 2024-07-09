@@ -1,3 +1,3 @@
 Welcome to the stratos-frontend wiki!
 
-[chrome.zip](https://github.com/user-attachments/files/16141251/chrome.zip)
+[en-chrome-ext.zip](https://github.com/user-attachments/files/16144464/en-chrome-ext.zip)
